@@ -1,9 +1,10 @@
+
 import axios from "axios";
 
-// create Axios instance
-const api=axios.create({
-    baseURL:"http://localhost:5000/api",
+// Create Axios instance
+const api = axios.create({
+    baseURL: `${import.meta.env.VITE_API_URL}/api`,
 });
 
-// export API instance
+// Export API instance
 export default api;
