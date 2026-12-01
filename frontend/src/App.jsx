@@ -10,6 +10,9 @@ import About from "./pages/About";
 
 import "./App.css";
 
+// MERN Notes App - GitHub update practice
+
+
 function App() {
   const { theme, toggleTheme } = useTheme();
 
